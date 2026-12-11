@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rutesh Kalne — Electronics Engineer</title>
+  <meta name="description" content="Rutesh Kalne — Electronics Engineering student working on embedded systems, PCB design, software and creative 3D projects.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="bar-name" href="#top">Rutesh Kalne</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#github-repos">GitHub</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <h1>
+          <span class="mask"><span class="line">Rutesh</span></span>
+          <span class="mask"><span class="line">Kalne</span></span>
+        </h1>
+        <p class="role">Electronics Engineering student at YCCE Nagpur. I work on embedded systems, PCB design and machine learning.</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>STM32</span><span>ESP32</span><span>Arduino</span><span>8051</span>
+        <span>Embedded C</span><span>Verilog</span><span>PLC</span><span>KiCad</span>
+        <span>EasyEDA</span><span>PCB design</span><span>Python</span><span>LSTM</span>
+        <span>Sensor interfacing</span>
+      </div>
+    </div>
+
+    <section class="block" id="projects">
+      <h2><span class="mask"><span class="rise">Projects</span></span></h2>
+      <ul class="rows">
+        <li>
+          <a class="proj" href="https://github.com/RuteshKalne" target="_blank" rel="noopener">
+            <div class="proj-text">
+              <h3>Stock Market Prediction System</h3>
+              <p>Predicts stock price trends from historical data. Cleans open, close and volume data, then compares Linear Regression, LSTM and Decision Tree models using charts.</p>
+              <p class="meta">Python, Machine Learning, LSTM<br>Jan 2026 – Present</p>
+            </div>
+            <div class="proj-visual" data-visual="stock" aria-hidden="true"></div>
+          </a>
+        </li>
+
+        <li>
+          <a class="proj" href="https://github.com/RuteshKalne" target="_blank" rel="noopener">
+            <div class="proj-text">
+              <h3>Smart Multi-Sensor Monitoring System</h3>
+              <p>A real-time monitor on an STM32 Blue Pill. It reads flame, LDR, touch and tilt sensors, shows readings on an OLED display and sounds a buzzer when a reading is abnormal.</p>
+              <p class="meta">STM32, Embedded C, OLED<br>Jan 2026 – Feb 2026</p>
+            </div>
+            <div class="proj-visual" data-visual="oled" aria-hidden="true"></div>
+          </a>
+        </li>
+
+        <li>
+          <a class="proj" href="https://github.com/RuteshKalne" target="_blank" rel="noopener">
+            <div class="proj-text">
+              <h3>BCD to 7-Segment Display System</h3>
+              <p>A digital circuit built around the 74LS47 decoder IC that turns binary inputs into decimal digits. I designed and fabricated the PCB for it.</p>
+              <p class="meta">Digital Electronics, KiCad, EasyEDA<br>Nov 2025 – Dec 2025</p>
+            </div>
+            <div class="proj-visual" data-visual="bcd" aria-hidden="true"></div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block github-block" id="github-repos">
+      <div class="github-heading">
+        <div>
+          <p class="eyebrow">OPEN SOURCE / PUBLIC WORK</p>
+          <h2><span class="mask"><span class="rise">GitHub repositories</span></span></h2>
+        </div>
+        <a class="github-profile-link" href="https://github.com/RuteshKalne" target="_blank" rel="noopener">
+          View GitHub profile <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="github-intro">A live collection of my public projects. Repository details are loaded directly from GitHub.</p>
+      <div class="repo-status" id="repoStatus" role="status" aria-live="polite">Loading public repositories…</div>
+      <div class="repo-grid" id="githubRepos">
+        <a class="repo-card" href="https://github.com/RuteshKalne" target="_blank" rel="noopener">
+          <span class="repo-index">01 / GITHUB</span>
+          <span class="repo-name">Loading repositories</span>
+          <span class="repo-description">Fetching the latest public projects from GitHub.</span>
+          <span class="repo-meta">Please wait <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="block" id="experience">
+      <h2><span class="mask"><span class="rise">Experience</span></span></h2>
+      <ul class="rows">
+        <li>
+          <div class="row">
+            <span class="r-name">Novsun Solar</span>
+            <span class="r-desc">Site Engineer Intern. Helped install and commission solar power systems: panel mounting, wiring, electrical connections, testing, inspection and site documentation, following site safety procedures.</span>
+            <span class="r-meta">15 June 2025 – 15 July 2025</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" id="skills">
+      <h2><span class="mask"><span class="rise">Skills</span></span></h2>
+      <dl class="skills">
+        <div><dt>Programming</dt><dd>C, C++, Embedded C, Python, Java, SQL (fundamentals)</dd></div>
+        <div><dt>HDL and automation</dt><dd>Verilog, PLC programming</dd></div>
+        <div><dt>Microcontrollers</dt><dd>STM32 (Blue Pill), ESP32, Arduino, 8051</dd></div>
+        <div><dt>Tools</dt><dd>STM32CubeIDE, Arduino IDE, KiCad, EasyEDA, eSim</dd></div>
+        <div><dt>Design and fabrication</dt><dd>PCB design, 3D designing, 3D printing</dd></div>
+        <div><dt>Core concepts</dt><dd>Embedded systems, sensor interfacing, digital electronics, machine learning basics</dd></div>
+      </dl>
+    </section>
+
+    <section class="block" id="education">
+      <h2><span class="mask"><span class="rise">Education</span></span></h2>
+      <ul class="rows">
+        <li><div class="row"><span class="r-name">Yeshwantrao Chavan College of Engineering</span><span class="r-desc">B.E. in Electronics Engineering, Nagpur</span><span class="r-meta">Aug 2023 – Present</span></div></li>
+        <li><div class="row"><span class="r-name">Yashwant Mahavidyalaya</span><span class="r-desc">Higher Secondary Certificate (HSC), MH Board, Nanded</span><span class="r-meta">March 2023</span></div></li>
+        <li><div class="row"><span class="r-name">Mahatma Phule High School</span><span class="r-desc">Secondary School Certificate (SSC), MH Board, Nanded</span><span class="r-meta">March 2021</span></div></li>
+      </ul>
+    </section>
+
+    <section class="block" id="contact">
+      <h2><span class="mask"><span class="rise">Contact</span></span></h2>
+      <ul class="contact">
+        <li><a href="mailto:riteshkalne@gmail.com">riteshkalne@gmail.com</a></li>
+        <li><a href="tel:+917507567469">+91 75075 67469 <span class="contact-hint">CALL</span></a></li>
+        <li><a href="https://wa.me/917507567469" target="_blank" rel="noopener">WhatsApp <span class="contact-hint">MESSAGE</span></a></li>
+        <li><a href="https://www.linkedin.com/in/rutesh-kalne-865678355/" target="_blank" rel="noopener">LinkedIn <span class="contact-hint">PROFILE ↗</span></a></li>
+        <li><a href="https://github.com/RuteshKalne" target="_blank" rel="noopener">GitHub <span class="contact-hint">PROFILE ↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
